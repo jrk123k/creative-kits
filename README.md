@@ -6,8 +6,6 @@ Public monorepo of reusable creative CLI / kit tools for AI music-video and retr
 
 **Proposed repository name:** `creative-kits` (public), under the GitHub account that owns this staging.
 
-This tree is a **local staging** copy only. Nothing has been pushed.
-
 ## Packages
 
 | Package | What it does |
